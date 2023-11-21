@@ -1,4 +1,4 @@
-# My menu
+# Menu
 * [Home][home]
 * [Installation][installation]
 * [ROS Package Generation][roscribe]
