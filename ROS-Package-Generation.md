@@ -1,5 +1,7 @@
 The following steps show how to use ROScribe in order to create your own ROS package using natural language interface:
 
+- Setup your OpenAI API key: `export OPENAI_API_KEY=[your api key]`
+
 - Start ROScribe by typing `roscribe` in the terminal.
 
 ![](https://github.com/RoboCoachTechnologies/ROScribe/blob/master/docs/assets/start.gif)
@@ -35,3 +37,12 @@ The following steps show how to use ROScribe in order to create your own ROS pac
 - You can launch your ROS package by using `roslaunch` command and calling the generated launch file.
 
 ![](https://github.com/RoboCoachTechnologies/ROScribe/blob/master/docs/assets/launch.gif)
+
+
+***
+
+
+Watch this demo to see how ROScribe works:
+- [ROScribe v0.0.2 demo: TurtleSim](https://www.youtube.com/watch?v=H2QaeelkReU)
+
+ROScribe uses OpenAI's `gpt-3.5-turbo-16k` as the default LLM. You can switch to other [supported models](https://python.langchain.com/docs/integrations/llms/) by LangChain; however you might have to get the API for each model or [run them locally](https://python.langchain.com/docs/integrations/llms/huggingface_pipelines).
